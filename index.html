@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Interrogez arXiv en français ou en anglais et obtenez une synthèse thématique avec des références scientifiques vérifiables.">
+    <title>Veille scientifique arXiv — Une recherche sourcée, en quelques secondes</title>
+    <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="Veille scientifique arXiv, accueil">
+            <span class="brand-mark" aria-hidden="true">V</span>
+            <span>Veille scientifique <span class="brand-accent">arXiv</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Navigation principale">
+            <a href="#fonctionnement">Fonctionnement</a>
+            <a href="#fiabilite">Fiabilité</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero page-width">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> VOTRE ASSISTANT DE VEILLE SCIENTIFIQUE</p>
+                <h1>Un sujet de recherche.<br>Une synthèse <span class="highlight">sourcée.</span></h1>
+                <p class="hero-description">
+                    Transformez n’importe quel sujet en synthèse thématique avec des références vérifiables,
+                    en quelques secondes. L’assistant échange en français ; posez votre question en français ou en anglais.
+                </p>
+                <div class="hero-actions">
+                    <p class="bubble-instruction"><span aria-hidden="true">↘</span> Touchez ou cliquez sur la mini-bulle de chat, en bas à droite.</p>
+                    <a class="text-link" href="#fonctionnement">Voir comment ça marche <span aria-hidden="true">↓</span></a>
+                </div>
+                <div class="prompt-example">
+                    <span class="prompt-icon" aria-hidden="true">✳</span>
+                    <span>Essayez : « Fais une synthèse thématique sur les agents d’intelligence artificielle »</span>
+                </div>
+            </div>
+
+            <div class="hero-card" aria-label="Aperçu d’une synthèse scientifique sourcée">
+                <div class="hero-card-header">
+                    <span class="status-dot"></span>
+                    <span>EXEMPLE DE SYNTHÈSE</span>
+                    <span class="response-time">≈ 15 s</span>
+                </div>
+                <h2>Agents d’intelligence artificielle</h2>
+                <p class="card-query">Recherche dans les publications arXiv</p>
+                <div class="mini-theme">
+                    <span class="theme-mark mark-purple"></span>
+                    <span>Protection des données et anonymat</span>
+                    <b>[1][2]</b>
+                </div>
+                <div class="mini-theme">
+                    <span class="theme-mark mark-blue"></span>
+                    <span>Alignement et gouvernance</span>
+                    <b>[4]</b>
+                </div>
+                <div class="mini-theme">
+                    <span class="theme-mark mark-green"></span>
+                    <span>Sciences sociales et collaboration</span>
+                    <b>[3][5]</b>
+                </div>
+                <div class="source-preview">
+                    <span class="source-file" aria-hidden="true">↗</span>
+                    <span><strong>Références arXiv</strong><small>Articles et liens vérifiables</small></span>
+                    <span class="source-count">3–8 articles</span>
+                </div>
+                <p class="card-footnote">Extrait illustratif · chaque citation renvoie à une référence réelle dans la réponse.</p>
+            </div>
+        </section>
+
+        <section class="quick-facts page-width" aria-label="En bref">
+            <div><strong>3 à 8</strong><span>articles pertinents · 5 par défaut</span></div>
+            <div><strong>2 à 4</strong><span>thèmes organisés</span></div>
+            <div><strong>≈ 15 s</strong><span>temps typique mesuré en test</span></div>
+            <div><strong>FR + EN</strong><span>questions en français ou anglais</span></div>
+        </section>
+
+        <section class="how-section page-width" id="fonctionnement">
+            <div class="section-heading">
+                <p class="eyebrow">COMMENT ÇA MARCHE</p>
+                <h2>De votre question<br>aux sources, en 3 étapes.</h2>
+                <p>Un parcours conversationnel pour explorer rapidement la recherche récente sur un sujet.</p>
+            </div>
+            <div class="steps-grid">
+                <article class="step-card">
+                    <span class="step-number number-purple">01</span>
+                    <h3>Demandez</h3>
+                    <p>Saisissez un sujet en français ou en anglais, par exemple : « agents d’intelligence artificielle ».</p>
+                    <span class="step-caption">Votre sujet, vos mots</span>
+                </article>
+                <article class="step-card">
+                    <span class="step-number number-blue">02</span>
+                    <h3>Explorez arXiv</h3>
+                    <p>L’assistant traduit le sujet en mots-clés anglais et interroge l’API publique arXiv. Il sélectionne de 3 à 8 articles, 5 par défaut.</p>
+                    <span class="step-caption">Requête reproductible</span>
+                </article>
+                <article class="step-card">
+                    <span class="step-number number-green">03</span>
+                    <h3>Lisez la synthèse</h3>
+                    <p>Obtenez une synthèse structurée par thèmes, suivie des références numérotées et de leurs liens.</p>
+                    <span class="step-caption">Chaque citation est vérifiable</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="features-section" id="fiabilite">
+            <div class="page-width">
+                <div class="section-heading features-heading">
+                    <p class="eyebrow">CONÇU POUR LA TRAÇABILITÉ</p>
+                    <h2>Une synthèse que vous<br>pouvez vérifier.</h2>
+                    <p>Les réponses s’appuient sur les résumés arXiv récupérés et indiquent comment retrouver chaque source.</p>
+                </div>
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <span class="feature-icon icon-purple" aria-hidden="true">✓</span>
+                        <h3>Sources réelles uniquement</h3>
+                        <p>La synthèse repose sur les résumés renvoyés par arXiv : aucun article, auteur, chiffre ou lien n’est inventé.</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="feature-icon icon-blue" aria-hidden="true">§</span>
+                        <h3>Citations traçables</h3>
+                        <p>Chaque affirmation est associée à des citations [1], [2]… qui correspondent à la liste de références.</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="feature-icon icon-green" aria-hidden="true">↗</span>
+                        <h3>Références vérifiables</h3>
+                        <p>Retrouvez auteurs, titre, identifiant arXiv, date, page de l’article, PDF et DOI lorsqu’il existe.</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="feature-icon icon-amber" aria-hidden="true">⌕</span>
+                        <h3>Recherche transparente</h3>
+                        <p>La requête arXiv exacte apparaît à la fin de la réponse pour pouvoir reproduire la recherche.</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="feature-icon icon-pink" aria-hidden="true">✳</span>
+                        <h3>Plus qu’une liste d’articles</h3>
+                        <p>Les résultats sont regroupés en 2 à 4 thèmes, avec une section « Limites et pistes ».</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="feature-icon icon-slate" aria-hidden="true">↺</span>
+                        <h3>Une conversation continue</h3>
+                        <p>L’assistant conserve le contexte récent pour permettre des questions de suivi. Sans résultat, il le dit et suggère d’autres mots-clés.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="example-section page-width" id="exemple">
+            <div class="example-intro">
+                <p class="eyebrow">À QUOI RESSEMBLE UNE RÉPONSE</p>
+                <h2>Une vue d’ensemble,<br>avec les sources à portée de clic.</h2>
+                <p>Extrait abrégé d’une exécution réelle. Les marqueurs de citation sont reliés à la liste complète dans la réponse du chatbot.</p>
+                <a class="text-link" href="https://arxiv.org/abs/2611.02319" target="_blank" rel="noopener noreferrer">
+                    Voir l’exemple de référence sur arXiv <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+            <article class="answer-card">
+                <div class="answer-topline">
+                    <span class="answer-label"><span></span> SYNTHÈSE THÉMATIQUE</span>
+                    <span class="answer-time">≈ 15 s</span>
+                </div>
+                <h3>Les agents d’intelligence artificielle</h3>
+                <ul class="theme-list">
+                    <li><span>Protection des données et anonymat</span><span class="citations">[1][2]</span></li>
+                    <li><span>Alignement et gouvernance</span><span class="citations">[4]</span></li>
+                    <li><span>Sciences sociales et collaboration humaine</span><span class="citations">[3][5]</span></li>
+                </ul>
+                <div class="limits-note">
+                    <strong>Limites et pistes</strong>
+                    <span>Une section dédiée aux limites et aux pistes de recherche complète la synthèse.</span>
+                </div>
+                <div class="reference" id="reference-1">
+                    <span class="reference-number">[1]</span>
+                    <div class="reference-details">
+                        <strong>Lee, Banerjee, Lee. « Accessed, never disclosed… »</strong>
+                        <span>arXiv:2611.02319</span>
+                        <div class="reference-links">
+                            <a href="https://arxiv.org/abs/2611.02319" target="_blank" rel="noopener noreferrer">Page arXiv ↗</a>
+                            <a href="https://arxiv.org/pdf/2611.02319" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="query-line"><span>Source : API publique arXiv</span><code>all:"artificial intelligence agents"</code></div>
+                <p class="example-note">Extrait abrégé fourni : les autres références [2] à [5] ne sont pas détaillées ici.</p>
+            </article>
+        </section>
+
+        <section class="chat-section" id="assistant">
+            <div class="chat-inner page-width">
+                <div class="chat-copy">
+                    <p class="eyebrow">VOTRE ASSISTANT EST PRÊT</p>
+                    <h2>Quelle question voulez-vous explorer ?</h2>
+                    <p>Discutez en français, demandez des précisions et suivez les références jusqu’aux articles arXiv.</p>
+                    <div class="chat-badges">
+                        <span><i class="tag-dot dot-purple"></i> Réponses en français</span>
+                        <span><i class="tag-dot dot-teal"></i> Sujets FR ou EN</span>
+                    </div>
+                </div>
+                <div class="chat-launch-card">
+                    <span class="chat-launch-icon" aria-hidden="true">✳</span>
+                    <p class="eyebrow">CHATBOT INTERACTIF</p>
+                    <h3>Votre assistant vous attend.</h3>
+                    <p>Touchez ou cliquez sur la mini-bulle de chat en bas à droite de l’écran pour démarrer une conversation.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="tech-section page-width" id="tech">
+            <div class="tech-copy">
+                <p class="eyebrow">SOUS LE CAPOT</p>
+                <h2>Une chaîne simple,<br>des sources ouvertes.</h2>
+                <p>Le workflow orchestre la recherche et la génération de la synthèse à partir des données publiques d’arXiv.</p>
+            </div>
+            <div class="tech-flow" aria-label="Technologies utilisées">
+                <span>Agent IA n8n</span><b aria-hidden="true">→</b>
+                <span>HTTP Request · arXiv API</span><b aria-hidden="true">→</b>
+                <span>Modèle OpenAI + mémoire de conversation</span>
+            </div>
+        </section>
+
+        <section class="faq-section page-width" id="faq">
+            <div class="faq-heading">
+                <p class="eyebrow">FAQ</p>
+                <h2>Avant de vous lancer.</h2>
+            </div>
+            <div class="faq-list">
+                <details>
+                    <summary>D’où viennent les sources ?</summary>
+                    <p>Uniquement de l’API publique arXiv. La synthèse s’appuie sur les résumés des articles renvoyés par la recherche.</p>
+                </details>
+                <details>
+                    <summary>Puis-je vérifier les références ?</summary>
+                    <p>Oui. Chaque référence comprend un lien vers sa page arXiv et son PDF, ainsi qu’un DOI lorsqu’il est disponible.</p>
+                </details>
+                <details>
+                    <summary>Les articles arXiv sont-ils tous évalués par les pairs ?</summary>
+                    <p>Non. arXiv héberge des prépublications ; toutes n’ont pas nécessairement été évaluées par les pairs.</p>
+                </details>
+                <details>
+                    <summary>Que faire si aucun résultat n’est trouvé ?</summary>
+                    <p>L’assistant signale l’absence de résultats et propose d’essayer d’autres mots-clés.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer page-width">
+        <a class="brand footer-brand" href="#" aria-label="Retour en haut de page">
+            <span class="brand-mark" aria-hidden="true">V</span>
+            <span>Veille scientifique <span class="brand-accent">arXiv</span></span>
+        </a>
+        <p>Copy right © 2026 Ayoub YAFOUZE - Youssef DOUYRY. Tous droits réservés.</p>
+        <a href="https://info.arxiv.org/help/api/index.html" target="_blank" rel="noopener noreferrer">API publique arXiv ↗</a>
+    </footer>
+    <script type="module">
+        import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+        createChat({
+            webhookUrl: 'https://ayouby.app.n8n.cloud/webhook/75675780-c68b-4fc4-a05a-45f8908254e0/chat',
+            mode: 'window',
+            initialMessages: [
+                'Bonjour ! Donnez-moi un sujet scientifique : je cherche sur arXiv et je vous rends une synthèse thématique avec les liens sources.'
+            ],
+            i18n: {
+                en: {
+                    title: 'Veille scientifique arXiv',
+                    subtitle: 'Synthèses sourcées à partir d’arXiv',
+                    inputPlaceholder: 'Votre sujet de recherche…',
+                    getStarted: 'Nouvelle conversation',
+                    footer: '',
+                },
+            },
+        });
+    </script>
+</body>
+</html>
