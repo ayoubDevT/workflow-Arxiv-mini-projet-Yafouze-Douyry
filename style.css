@@ -145,7 +145,7 @@ h1 {
 }
 
 .highlight {
-    color: var(--purple);
+    color: var(--purple); 
 }
 
 .hero-description {
