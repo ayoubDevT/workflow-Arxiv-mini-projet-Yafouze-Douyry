@@ -56,7 +56,7 @@ summary:focus-visible {
     align-items: center;
     gap: 10px;
     font-family: "Manrope", sans-serif;
-    font-size: 17px;
+    font-size: 20px;
     font-weight: 800;
     letter-spacing: -0.65px;
     white-space: nowrap;
@@ -70,7 +70,7 @@ summary:focus-visible {
     border-radius: 9px;
     color: #fff;
     background: var(--purple);
-    font-size: 17px;
+    font-size: 20px;
     font-weight: 800;
 }
 
@@ -83,7 +83,7 @@ summary:focus-visible {
     align-items: center;
     gap: 27px;
     color: var(--muted);
-    font-size: 12px;
+    font-size: 17px;
     font-weight: 600;
 }
 
@@ -104,7 +104,7 @@ summary:focus-visible {
 .eyebrow {
     margin: 0 0 17px;
     color: #7772a5;
-    font-size: 10px;
+    font-size: 14px;
     font-weight: 700;
     letter-spacing: 1.55px;
 }
@@ -138,7 +138,7 @@ h3 {
 
 h1 {
     margin-bottom: 19px;
-    font-size: clamp(43px, 5.3vw, 62px);
+    font-size: clamp(49px, 7vw, 71px);
     font-weight: 700;
     line-height: 1.1;
     letter-spacing: -3.2px;
@@ -152,7 +152,7 @@ h1 {
     max-width: 500px;
     margin-bottom: 25px;
     color: var(--muted);
-    font-size: 14px;
+    font-size: 19px;
     line-height: 1.8;
 }
 
@@ -169,18 +169,18 @@ h1 {
     gap: 8px;
     margin: 0;
     color: #4b566c;
-    font-size: 11px;
+    font-size: 16px;
     font-weight: 600;
 }
 
 .bubble-instruction span {
     color: var(--purple);
-    font-size: 16px;
+    font-size: 22px;
 }
 
 .text-link {
     color: #354158;
-    font-size: 11px;
+    font-size: 16px;
     font-weight: 700;
 }
 
@@ -196,7 +196,7 @@ h1 {
     gap: 10px;
     margin-top: 27px;
     color: #788196;
-    font-size: 10px;
+    font-size: 14px;
     line-height: 1.6;
 }
 
@@ -228,7 +228,7 @@ h1 {
     align-items: center;
     gap: 8px;
     color: #8b91a2;
-    font-size: 8px;
+    font-size: 11px;
     font-weight: 700;
     letter-spacing: 1px;
 }
@@ -254,14 +254,14 @@ h1 {
 
 .hero-card h2 {
     margin: 20px 0 5px;
-    font-size: 19px;
+    font-size: 22px;
     letter-spacing: -0.7px;
 }
 
 .card-query {
     margin-bottom: 20px;
     color: #9299a8;
-    font-size: 10px;
+    font-size: 14px;
 }
 
 .mini-theme {
@@ -271,13 +271,13 @@ h1 {
     gap: 10px;
     border-bottom: 1px solid #f0f1f5;
     color: #455066;
-    font-size: 10px;
+    font-size: 14px;
 }
 
 .mini-theme b {
     margin-left: auto;
     color: var(--purple);
-    font-size: 9px;
+    font-size: 12px;
 }
 
 .theme-mark {
@@ -310,7 +310,7 @@ h1 {
     border-radius: 8px;
     color: #a35239;
     background: #fff0e9;
-    font-size: 14px;
+    font-size: 19px;
 }
 
 .source-preview > span:nth-child(2) {
@@ -320,25 +320,25 @@ h1 {
 
 .source-preview strong {
     color: #39445a;
-    font-size: 10px;
+    font-size: 14px;
 }
 
 .source-preview small {
     color: #8a92a2;
-    font-size: 8px;
+    font-size: 11px;
 }
 
 .source-count {
     margin-left: auto;
     color: #7d70cd;
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 700;
 }
 
 .card-footnote {
     margin: 12px 0 0;
     color: #959bab;
-    font-size: 8px;
+    font-size: 11px;
     line-height: 1.5;
 }
 
@@ -359,13 +359,13 @@ h1 {
 .quick-facts strong {
     color: #394157;
     font-family: "Manrope", sans-serif;
-    font-size: 17px;
+    font-size: 20px;
     letter-spacing: -0.5px;
 }
 
 .quick-facts span {
     color: #828b9e;
-    font-size: 9px;
+    font-size: 12px;
 }
 
 .how-section {
@@ -392,7 +392,7 @@ h1 {
 .tech-copy h2,
 .faq-heading h2 {
     margin-bottom: 0;
-    font-size: 35px;
+    font-size: 40px;
     line-height: 1.2;
     letter-spacing: -1.7px;
 }
@@ -401,7 +401,7 @@ h1 {
     max-width: 360px;
     margin-bottom: 3px;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 16px;
     line-height: 1.75;
 }
 
@@ -434,7 +434,7 @@ h1 {
     place-items: center;
     margin-bottom: 17px;
     border-radius: 10px;
-    font-size: 10px;
+    font-size: 14px;
     font-weight: 800;
 }
 
@@ -451,7 +451,7 @@ h1 {
 .step-card h3,
 .feature-card h3 {
     margin-bottom: 8px;
-    font-size: 14px;
+    font-size: 19px;
     letter-spacing: -0.3px;
 }
 
@@ -459,13 +459,13 @@ h1 {
 .feature-card p {
     margin-bottom: 13px;
     color: #778196;
-    font-size: 10px;
+    font-size: 14px;
     line-height: 1.7;
 }
 
 .step-caption {
     color: #8c7de9;
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 700;
 }
 
@@ -495,7 +495,7 @@ h1 {
 
 .feature-icon {
     margin-bottom: 14px;
-    font-size: 14px;
+    font-size: 19px;
 }
 
 .feature-card p {
@@ -520,13 +520,13 @@ h1 {
 
 .example-intro h2 {
     margin-bottom: 14px;
-    font-size: 32px;
+    font-size: 37px;
 }
 
 .example-intro > p:not(.eyebrow) {
     margin-bottom: 17px;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 16px;
     line-height: 1.8;
 }
 
@@ -556,7 +556,7 @@ h1 {
 
 .answer-card h3 {
     margin-bottom: 14px;
-    font-size: 15px;
+    font-size: 20px;
     letter-spacing: -0.4px;
 }
 
@@ -575,7 +575,7 @@ h1 {
     padding: 10px 0;
     border-bottom: 1px solid #f0f1f5;
     color: #505b70;
-    font-size: 10px;
+    font-size: 14px;
 }
 
 .citations {
@@ -596,12 +596,12 @@ h1 {
 
 .limits-note strong {
     color: #6f5622;
-    font-size: 10px;
+    font-size: 14px;
 }
 
 .limits-note span {
     color: #8b7c5c;
-    font-size: 9px;
+    font-size: 12px;
     line-height: 1.6;
 }
 
@@ -617,7 +617,7 @@ h1 {
 
 .reference-number {
     color: var(--purple);
-    font-size: 10px;
+    font-size: 14px;
     font-weight: 800;
 }
 
@@ -628,13 +628,13 @@ h1 {
 
 .reference-details strong {
     color: #414b60;
-    font-size: 9px;
+    font-size: 12px;
     line-height: 1.5;
 }
 
 .reference-details > span {
     color: #858da0;
-    font-size: 9px;
+    font-size: 12px;
 }
 
 .reference-links {
@@ -644,7 +644,7 @@ h1 {
 
 .reference-links a {
     color: #6b5bda;
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 700;
 }
 
@@ -655,7 +655,7 @@ h1 {
     gap: 7px;
     margin-top: 14px;
     color: #80899b;
-    font-size: 9px;
+    font-size: 12px;
 }
 
 .query-line code {
@@ -664,13 +664,13 @@ h1 {
     color: #545d73;
     background: #f2f3f8;
     font-family: Consolas, monospace;
-    font-size: 9px;
+    font-size: 12px;
 }
 
 .example-note {
     margin: 9px 0 0;
     color: #969dad;
-    font-size: 8px;
+    font-size: 11px;
 }
 
 .chat-section {
@@ -690,14 +690,14 @@ h1 {
 .chat-copy h2 {
     max-width: 430px;
     margin-bottom: 14px;
-    font-size: 36px;
+    font-size: 41px;
 }
 
 .chat-copy > p:not(.eyebrow) {
     max-width: 405px;
     margin-bottom: 19px;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 16px;
     line-height: 1.8;
 }
 
@@ -716,7 +716,7 @@ h1 {
     border-radius: 8px;
     color: #505a70;
     background: #fff;
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 600;
 }
 
@@ -750,7 +750,7 @@ h1 {
     border-radius: 11px;
     color: var(--purple);
     background: #f0edff;
-    font-size: 19px;
+    font-size: 22px;
 }
 
 .chat-launch-card .eyebrow {
@@ -759,13 +759,13 @@ h1 {
 
 .chat-launch-card h3 {
     margin-bottom: 9px;
-    font-size: 17px;
+    font-size: 20px;
 }
 
 .chat-launch-card > p:not(.eyebrow) {
     margin-bottom: 20px;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 16px;
     line-height: 1.7;
 }
 
@@ -790,14 +790,14 @@ h1 {
 
 .tech-copy h2 {
     margin-bottom: 11px;
-    font-size: 29px;
+    font-size: 33px;
 }
 
 .tech-copy > p:last-child {
     max-width: 350px;
     margin-bottom: 0;
     color: #b7bdcd;
-    font-size: 10px;
+    font-size: 14px;
     line-height: 1.7;
 }
 
@@ -815,14 +815,14 @@ h1 {
     border-radius: 8px;
     color: #e6e8f0;
     background: #2b3146;
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 600;
     text-align: center;
 }
 
 .tech-flow b {
     color: #a99df7;
-    font-size: 12px;
+    font-size: 17px;
 }
 
 .faq-section {
@@ -833,7 +833,7 @@ h1 {
 }
 
 .faq-heading h2 {
-    font-size: 31px;
+    font-size: 36px;
 }
 
 .faq-list details {
@@ -849,7 +849,7 @@ h1 {
     padding: 16px 30px 16px 0;
     color: #364157;
     cursor: pointer;
-    font-size: 11px;
+    font-size: 16px;
     font-weight: 700;
     list-style: none;
 }
@@ -864,7 +864,7 @@ h1 {
     top: 50%;
     right: 3px;
     color: var(--purple);
-    font-size: 18px;
+    font-size: 21px;
     font-weight: 400;
     transform: translateY(-50%);
 }
@@ -877,7 +877,7 @@ h1 {
     max-width: 600px;
     margin: -2px 0 15px;
     color: var(--muted);
-    font-size: 10px;
+    font-size: 14px;
     line-height: 1.7;
 }
 
@@ -891,20 +891,20 @@ h1 {
 }
 
 .footer-brand {
-    font-size: 13px;
+    font-size: 18px;
 }
 
 .footer-brand .brand-mark {
     width: 26px;
     height: 26px;
-    font-size: 14px;
+    font-size: 19px;
 }
 
 .site-footer p,
 .site-footer > a:last-child {
     margin: 0;
     color: #858da0;
-    font-size: 9px;
+    font-size: 12px;
 }
 
 .site-footer > a:last-child:hover {
@@ -942,7 +942,7 @@ h1 {
     }
 
     .brand {
-        font-size: 14px;
+        font-size: 19px;
     }
 
     .brand-mark {
@@ -962,7 +962,7 @@ h1 {
     }
 
     h1 {
-        font-size: clamp(42px, 11vw, 56px);
+        font-size: clamp(48px, 15vw, 64px);
         letter-spacing: -2.7px;
     }
 
@@ -993,7 +993,7 @@ h1 {
     .section-heading h2,
     .example-intro h2,
     .chat-copy h2 {
-        font-size: 31px;
+        font-size: 36px;
     }
 
     .steps-grid,
@@ -1069,7 +1069,7 @@ h1 {
 
     .brand {
         gap: 7px;
-        font-size: 12px;
+        font-size: 17px;
     }
 
     .hero-actions {
@@ -1084,7 +1084,7 @@ h1 {
     }
 
     .mini-theme {
-        font-size: 9px;
+        font-size: 12px;
     }
 
     .tech-flow {
